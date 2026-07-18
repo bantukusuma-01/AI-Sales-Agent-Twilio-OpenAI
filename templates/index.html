@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Sales Agent Dashboard</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="header-row">
+        <div>
+          <h1>AI Sales Agent</h1>
+          <p class="subtitle">Trigger a smart course booking call with one click.</p>
+        </div>
+      </div>
+      <div class="content">
+        <label class="input-label" for="phoneInput">Phone Number</label>
+        <input id="phoneInput" type="text" placeholder="+1234567890" />
+        <button id="callBtn" class="primary-btn">Call</button>
+        <div id="status" class="status"></div>
+        <div id="connecting" class="connecting hidden">
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+        <p class="hint">Use + country code. Make sure your Twilio and webhook settings are configured.</p>
+      </div>
+    </div>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
